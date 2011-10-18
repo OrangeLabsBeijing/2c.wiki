@@ -1,11 +1,11 @@
 Welcome to the 2c wiki!
 
 #Roadmap
-* WebGL port coming very soon.
-* More samples.
-* Getting started guide.
-* Projects showcase.
-* Architecture guide.
+* WebGL port coming very soon
+* More samples
+* Getting started guide
+* Projects showcase
+* Architecture guide
 
 #Unplanned Work
 * Windows Phone 7 port
@@ -17,3 +17,4 @@ Welcome to the 2c wiki!
 * Multithreaded Update/Renderer split (iOS first, other platforms to follow)
 * Scene Editor - Data driven or code generation?
 * Doxygen?
+* Use 16bit textures
