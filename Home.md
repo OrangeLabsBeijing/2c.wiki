@@ -1,3 +1,13 @@
 Welcome to the 2c wiki!
 
-#[Roadmap](https://github.com/OrangeLabsUK/2c/wiki/Roadmap)
+#Development
+* **Introduction**
+* **Architecture**
+* [**Roadmap**](https://github.com/OrangeLabsUK/2c/wiki/Roadmap)
+* **Git**
+* **Tools**
+
+#Platforms
+* **Android** - Guide to developing for Android.
+* **iOS** - Guide to developing for iOS.
+* **Qt** - Guide to developing for Qt (Windows/Mac/Linux).
