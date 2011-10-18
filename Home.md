@@ -16,3 +16,4 @@ Welcome to the 2c wiki!
 * Alpha only texture for Fonts
 * Multithreaded Update/Renderer split (iOS first, other platforms to follow)
 * Scene Editor - Data driven or code generation?
+* Doxygen?
