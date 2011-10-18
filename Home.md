@@ -18,3 +18,4 @@ Welcome to the 2c wiki!
 * Scene Editor - Data driven or code generation?
 * Doxygen?
 * Use 16bit textures
+* Integrate ffmpeg muxing - Needs to be done without bloating the base engine.
