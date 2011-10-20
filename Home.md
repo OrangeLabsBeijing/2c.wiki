@@ -11,3 +11,7 @@ Welcome to the 2c wiki!
 * **Android** - Guide to developing for Android.
 * **iOS** - Guide to developing for iOS.
 * **Qt** - Guide to developing for Qt (Windows/Mac/Linux).
+
+#Showcase
+* **Samples** - Guide to the samples packaged with the framework.
+* [**FaceStalker**](https://github.com/SoftPoetry/FaceStalker) - Facebook photo gallery app.
