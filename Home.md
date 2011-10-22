@@ -11,6 +11,7 @@ Welcome to the 2c wiki!
 * **Android** - Guide to developing for Android.
 * **iOS** - Guide to developing for iOS.
 * **Qt** - Guide to developing for Qt (Windows/Mac/Linux).
+* **WebGL** - Guide to developing for WebGL
 
 #Showcase
 * **Samples** - Guide to the samples packaged with the framework.
