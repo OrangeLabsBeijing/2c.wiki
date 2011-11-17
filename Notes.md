@@ -6,6 +6,7 @@ Some useful math operations that you should know by heart.
 
 ### How to find the angle between two vectors
 http://www.youtube.com/watch?v=98C7iv8OcnI
+
 cos( angle ) = dotProduct( a, b ) / ( a.length() * b.length() )
 
 function dotProduct(a, b)
