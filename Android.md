@@ -29,6 +29,15 @@
 
 `//#define DEBUGON`
 
+4) AndroidManifest.xml
+
+Debuggable = false
+
+
+5) Sign application
+
+http://developer.android.com/guide/publishing/app-signing.html#ExportWizard
+
 # Eclipse
 
 ### Disable Syntax Error Check in Eclipse
