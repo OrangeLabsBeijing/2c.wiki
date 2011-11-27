@@ -8,7 +8,7 @@ Welcome to the 2c wiki!
 * **Tools**
 
 #Platforms
-* **Android** - Guide to developing for Android.
+* [**Android**](https://github.com/OrangeLabsUK/2c/wiki/Android) - Guide to developing for Android.
 * **iOS** - Guide to developing for iOS.
 * **Qt** - Guide to developing for Qt (Windows/Mac/Linux).
 * **WebGL** - Guide to developing for WebGL
