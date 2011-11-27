@@ -1,5 +1,22 @@
 ### [Home](https://github.com/OrangeLabsUK/2c/wiki/Home) > Android
 
+# Compatibility
+Based off Android 2.2 (API Level 8)
+
+Requires OpenGL ES 2.0
+
+Verified to be functional on the following devices:
+
+> Google Nexus S
+
+> HTC Desire
+
+> HTC Incredible S
+
+> Samsung Galaxy S2
+
+> Sony Xperia Play
+
 # Building
 
 ### Release build
