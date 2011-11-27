@@ -1,5 +1,34 @@
 ### [Home](https://github.com/OrangeLabsUK/2c/wiki/Home) > Android
 
+# Building
+
+### Release build
+1) Application.mk
+
+`# CCRelease: Turn these on for a release build`
+
+`APP_OPTIM         	:= release`
+
+`APP_ABI			+= armeabi-v7a`
+
+2) jni/Source/Android.mk
+
+`# CCRelease: Makes macros debugable`
+
+`#LOCAL_CPPFLAGS  += -g3`
+
+`# CCRelease: We don't need accurate floating point maths, do we?`
+
+`LOCAL_CPPFLAGS  += -ffast-math`
+
+`LOCAL_CPPFLAGS  += -O3 -funroll-loops -DFPM_ARM`
+
+3) CCPlatform.h
+
+`// CCRelease: Remove for release build`
+
+`//#define DEBUGON`
+
 # Eclipse
 
 ### Disable Syntax Error Check in Eclipse
