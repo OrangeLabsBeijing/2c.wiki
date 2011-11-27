@@ -6,6 +6,7 @@ Welcome to the 2c wiki!
 * [**Roadmap**](https://github.com/OrangeLabsUK/2c/wiki/Roadmap)
 * **Git**
 * **Tools**
+* [**Notes**](https://github.com/OrangeLabsUK/2c/wiki/Notes)
 
 #Platforms
 * [**Android**](https://github.com/OrangeLabsUK/2c/wiki/Android) - Guide to developing for Android.
