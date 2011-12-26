@@ -2,6 +2,15 @@
 
 # Installation
 1. Download Eclipse Classic (3.7.1 64bit) http://www.eclipse.org/downloads/
+2. Install ADT in Eclipse.
+
+> Help > Install New Software..
+
+> https://dl-ssl.google.com/android/eclipse/
+
+> Tick Developer Tools
+
+> Select Next, install ignoring any security warnings, then restart Eclipse.
 
 # Compatibility
 Based off Android 2.2 (API Level 8)
