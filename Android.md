@@ -1,8 +1,9 @@
 ### [Home](https://github.com/OrangeLabsUK/2c/wiki/Home) > Android
 
 # Installation
-1. Download Eclipse Classic (3.7.1 64bit) http://www.eclipse.org/downloads/
-2. Install ADT in Eclipse.
+1) Download Eclipse Classic (3.7.1 64bit) http://www.eclipse.org/downloads/
+
+2) Install ADT in Eclipse.
 
 > Help > Install New Software..
 
@@ -12,7 +13,7 @@
 
 > Select Next, install ignoring any security warnings, then restart Eclipse.
 
-3. Set Eclipse Android SDK Path
+3) Set Eclipse Android SDK Path
 
 > Eclipse > Preferences > Android
 
