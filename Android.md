@@ -12,6 +12,12 @@
 
 > Select Next, install ignoring any security warnings, then restart Eclipse.
 
+3. Set Eclipse Android SDK Path
+
+> Eclipse > Preferences > Android
+
+> Set SDK location to /Users/cairo/Dev/Android/android-sdk-mac_86
+
 # Compatibility
 Based off Android 2.2 (API Level 8)
 
