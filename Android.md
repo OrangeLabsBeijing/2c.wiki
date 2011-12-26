@@ -1,9 +1,26 @@
 ### [Home](https://github.com/OrangeLabsUK/2c/wiki/Home) > Android
 
 # Installation
-1) Download Eclipse Classic (3.7.1 64bit) http://www.eclipse.org/downloads/
 
-2) Install ADT in Eclipse.
+1) Android SDK 
+
+> Download SDK http://developer.android.com/sdk/index.html
+
+> Extract to ~/Dev/Android/android-sdk-mac_86
+
+> Run 'android' from the tools directory
+
+> Download all packages.
+
+2) Android NDK
+
+> Download NDK r5b http://developer.android.com/sdk/ndk/index.html
+
+> Extract to ~/Dev/Android/android-ndk-r5b
+
+3) Download Eclipse Classic (3.7.1 64bit) http://www.eclipse.org/downloads/
+
+4) Install ADT in Eclipse.
 
 > Help > Install New Software..
 
@@ -13,13 +30,13 @@
 
 > Select Next, install ignoring any security warnings, then restart Eclipse.
 
-3) Set Eclipse Android SDK Path
+5) Set Eclipse Android SDK Path
 
 > Eclipse > Preferences > Android
 
-> Set SDK location to /Users/cairo/Dev/Android/android-sdk-mac_86
+> Set SDK location to /Users/[username]/Dev/Android/android-sdk-mac_86
 
-4) Install Sequoyah for NDK Support
+6) Install Sequoyah for NDK Support
 
 > Help > Install New Software..
 
@@ -30,6 +47,12 @@
 > Tick Sequoyah Android Native Code Support
 
 > Next, install, restart.
+
+7) Set Eclipse Android NDK Path
+
+> Eclipse > Preferences > Android > Native Development
+
+> Set NDK location to /Users/[username]/Dev/Android/android-ndk-r5b
 
 # Compatibility
 Based off Android 2.2 (API Level 8)
