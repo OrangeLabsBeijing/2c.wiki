@@ -54,6 +54,12 @@
 
 > Set NDK location to /Users/[username]/Dev/Android/android-ndk-r5b
 
+8) Settings
+
+> Disable automatic building
+
+> Disable code analysis to remove warnings from C code. (Eclipse > Preferences > C/C++ > Code Analysis > Untick all)
+
 # Compatibility
 Based off Android 2.2 (API Level 8)
 
