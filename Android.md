@@ -14,9 +14,9 @@
 
 2) Android NDK
 
-> Download NDK r5b http://developer.android.com/sdk/ndk/index.html
+> Download NDK r7 http://developer.android.com/sdk/ndk/index.html
 
-> Extract to ~/Dev/Android/android-ndk-r5b
+> Extract to ~/Dev/Android/android-ndk-r7
 
 3) Download Eclipse Classic (3.7.1 64bit) http://www.eclipse.org/downloads/
 
@@ -52,7 +52,7 @@
 
 > Eclipse > Preferences > Android > Native Development
 
-> Set NDK location to /Users/[username]/Dev/Android/android-ndk-r5b
+> Set NDK location to /Users/[username]/Dev/Android/android-ndk-r7
 
 8) Settings
 
