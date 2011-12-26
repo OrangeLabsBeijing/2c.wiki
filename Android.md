@@ -19,6 +19,18 @@
 
 > Set SDK location to /Users/cairo/Dev/Android/android-sdk-mac_86
 
+4) Install Sequoyah for NDK Support
+
+> Help > Install New Software..
+
+> http://download.eclipse.org/sequoyah/updates/2.0/
+
+> Untick group items by category
+
+> Tick Sequoyah Android Native Code Support
+
+> Next, install, restart.
+
 # Compatibility
 Based off Android 2.2 (API Level 8)
 
