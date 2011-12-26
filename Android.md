@@ -1,5 +1,8 @@
 ### [Home](https://github.com/OrangeLabsUK/2c/wiki/Home) > Android
 
+# Installation
+1. Download Eclipse Classic (3.7.1 64bit) http://www.eclipse.org/downloads/
+
 # Compatibility
 Based off Android 2.2 (API Level 8)
 
