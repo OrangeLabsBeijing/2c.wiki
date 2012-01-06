@@ -6,7 +6,7 @@
 
 > Download SDK http://developer.android.com/sdk/index.html
 
-> Extract to ~/Dev/Android/android-sdk-mac_86
+> Extract to ~/Dev/Android/android-sdk-mac_86 (OSX)
 
 > Run 'android' from the tools directory
 
@@ -16,7 +16,7 @@
 
 > Download NDK r7 http://developer.android.com/sdk/ndk/index.html
 
-> Extract to ~/Dev/Android/android-ndk-r7
+> Extract to ~/Dev/Android/android-ndk-r7 (OSX)
 
 3) Download Eclipse Classic (3.7.1 64bit) http://www.eclipse.org/downloads/
 
@@ -30,13 +30,7 @@
 
 > Select Next, install ignoring any security warnings, then restart Eclipse.
 
-5) Set Eclipse Android SDK Path
-
-> Eclipse > Preferences > Android
-
-> Set SDK location to /Users/[username]/Dev/Android/android-sdk-mac_86
-
-6) Install Sequoyah for NDK Support
+5) Install Sequoyah for NDK Support
 
 > Help > Install New Software..
 
@@ -48,13 +42,17 @@
 
 > Next, install, restart.
 
-7) Set Eclipse Android NDK Path
+6) Set Eclipse Android SDK & NDK Path
+
+> Eclipse > Preferences > Android
+
+> Set SDK location to /Users/[username]/Dev/Android/android-sdk-mac_86 (OSX)
 
 > Eclipse > Preferences > Android > Native Development
 
-> Set NDK location to /Users/[username]/Dev/Android/android-ndk-r7
+> Set NDK location to /Users/[username]/Dev/Android/android-ndk-r7 (OSX)
 
-8) Settings
+7) Settings
 
 > Disable automatic building
 
